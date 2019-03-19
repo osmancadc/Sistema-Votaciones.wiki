@@ -16,6 +16,10 @@ En el siguiente documento se presentara la documentación correspondiente al pri
 proyecto de la clase Sistemas Distribuidos. En el mismo se incluye un diagrama de flujo, un diagrama de
 clases y la explicación correspondiente de los componentes principales del sistema.
 
+## Diagrama de clases
+
+![](https://imgur.com/nX7wt60)
+
 ## Descripción componentes principales
 
 ### Servidor
